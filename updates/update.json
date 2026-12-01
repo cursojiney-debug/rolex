@@ -1,19 +1,19 @@
 {
-    "versionName": "1.4.8",
-    "versionCode": 2013,
-    "apkFile": "ROLEX-1.4.8-arm64-v8a.apk",
-    "apkUrl": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.4.8-arm64-v8a.apk",
-    "size": 28612856,
-    "sha256": "883a25943137a9182cf49846fcaf517ec75a21cc55391157336310c417cd7a23",
-    "notes": "Fullscreen video no longer freezes the app. Back now follows real browser history, file uploads work from inside the app, and pull-to-refresh is available on every screen. Lectures downloaded before this update open again (older formats are read too), downloads show live speed, size and time left, videos gain playback speed up to 4.5x, double-tap seek, frame screenshots saved to DCIM/ROLEX, and a richer PDF reader with page jump, fit-width and save to gallery.",
+    "versionName": "1.4.9",
+    "versionCode": 2014,
+    "apkFile": "ROLEX-1.4.9-arm64-v8a.apk",
+    "apkUrl": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.4.9-arm64-v8a.apk",
+    "size": 28796328,
+    "sha256": "cc33c66f8495e127d530bfd4897e192cc7b74c6267c7f8ee63764a5e5cb4f778",
+    "notes": "ROLEX now looks and moves like a Pixel: Material You surfaces, pill buttons, smooth page transitions and the system font. Downloads run one at a time in an ordered queue, so several lectures no longer compete for the same connection. The app asks the redirector for today's live frontend on every launch and opens it directly. Requests from the signed app carry a short-lived cryptographic timestamp that the server verifies, and verified downloads skip the media rate limit. Playback links opened in another tab or app are refused.",
     "mandatory": false,
-    "publishedAt": "2026-10-21",
+    "publishedAt": "2026-12-01",
     "apks": {
         "arm64-v8a": {
-            "file": "ROLEX-1.4.8-arm64-v8a.apk",
-            "url": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.4.8-arm64-v8a.apk",
-            "size": 28612856,
-            "sha256": "883a25943137a9182cf49846fcaf517ec75a21cc55391157336310c417cd7a23"
+            "file": "ROLEX-1.4.9-arm64-v8a.apk",
+            "url": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.4.9-arm64-v8a.apk",
+            "size": 28796328,
+            "sha256": "cc33c66f8495e127d530bfd4897e192cc7b74c6267c7f8ee63764a5e5cb4f778"
         }
     }
 }
