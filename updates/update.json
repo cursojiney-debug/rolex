@@ -1,19 +1,19 @@
 {
-    "versionName": "1.4.9",
-    "versionCode": 2014,
-    "apkFile": "ROLEX-1.4.9-arm64-v8a.apk",
-    "apkUrl": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.4.9-arm64-v8a.apk",
-    "size": 28796328,
-    "sha256": "cc33c66f8495e127d530bfd4897e192cc7b74c6267c7f8ee63764a5e5cb4f778",
-    "notes": "ROLEX now looks and moves like a Pixel: Material You surfaces, pill buttons, smooth page transitions and the system font. Downloads run one at a time in an ordered queue, so several lectures no longer compete for the same connection. The app asks the redirector for today's live frontend on every launch and opens it directly. Requests from the signed app carry a short-lived cryptographic timestamp that the server verifies, and verified downloads skip the media rate limit. Playback links opened in another tab or app are refused.",
-    "mandatory": false,
-    "publishedAt": "2026-12-01",
+    "versionName": "1.5.0",
+    "versionCode": 2015,
+    "apkFile": "ROLEX-1.5.0-arm64-v8a.apk",
+    "apkUrl": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.5.0-arm64-v8a.apk",
+    "size": 19671981,
+    "sha256": "289dc4f47d4dbe16b99f0d5f222771cec747447017634d946f83d7415d8474ef",
+    "notes": "A cleaner, faster ROLEX. The new blue launch screen gets you in with one tap, the app starts quicker and keeps itself on the latest build. This update is required before you continue.",
+    "mandatory": true,
+    "publishedAt": "2026-12-09",
     "apks": {
         "arm64-v8a": {
-            "file": "ROLEX-1.4.9-arm64-v8a.apk",
-            "url": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.4.9-arm64-v8a.apk",
-            "size": 28796328,
-            "sha256": "cc33c66f8495e127d530bfd4897e192cc7b74c6267c7f8ee63764a5e5cb4f778"
+            "file": "ROLEX-1.5.0-arm64-v8a.apk",
+            "url": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.5.0-arm64-v8a.apk",
+            "size": 19671981,
+            "sha256": "289dc4f47d4dbe16b99f0d5f222771cec747447017634d946f83d7415d8474ef"
         }
     }
 }
