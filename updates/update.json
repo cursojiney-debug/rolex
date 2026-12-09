@@ -4,7 +4,7 @@
     "apkFile": "ROLEX-1.5.0-arm64-v8a.apk",
     "apkUrl": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.5.0-arm64-v8a.apk",
     "size": 19671981,
-    "sha256": "289dc4f47d4dbe16b99f0d5f222771cec747447017634d946f83d7415d8474ef",
+    "sha256": "b9b1bef58aaa7c5fb03071dffd675f00f7604f70d048afa8a92dc49de62cccde",
     "notes": "A cleaner, faster ROLEX. The new blue launch screen gets you in with one tap, the app starts quicker and keeps itself on the latest build. This update is required before you continue.",
     "mandatory": true,
     "publishedAt": "2026-12-09",
@@ -13,7 +13,7 @@
             "file": "ROLEX-1.5.0-arm64-v8a.apk",
             "url": "https://raw.githubusercontent.com/cursojiney-debug/rolex/main/apks/ROLEX-1.5.0-arm64-v8a.apk",
             "size": 19671981,
-            "sha256": "289dc4f47d4dbe16b99f0d5f222771cec747447017634d946f83d7415d8474ef"
+            "sha256": "b9b1bef58aaa7c5fb03071dffd675f00f7604f70d048afa8a92dc49de62cccde"
         }
     }
 }
